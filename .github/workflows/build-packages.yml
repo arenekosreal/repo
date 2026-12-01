@@ -267,8 +267,6 @@ jobs:
           - type: aur
             pkgbase: waywallen-display
           - type: aur
-            pkgbase: web-ext
-          - type: aur
             pkgbase: xdg-ninja
           - type: aur
             pkgbase: zam-web
@@ -450,10 +448,6 @@ jobs:
       matrix:
         runs-on: ${{ fromJSON(needs.prepare.outputs.runs-on) }}
         package:
-          - type: aur
-            pkgbase: firefox-extension-plasma-integration
-            depends:
-              - web-ext
           - type: aur
             pkgbase: patool
             depends:
