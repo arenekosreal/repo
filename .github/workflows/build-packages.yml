@@ -122,7 +122,7 @@ jobs:
             pkgbase: csharp-ls
           - type: aur
             pkgbase: dendrite
-          - type: aur
+          - type: local
             pkgbase: docker-language-server
           - type: aur
             pkgbase: downgrade

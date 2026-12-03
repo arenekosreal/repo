@@ -1,0 +1,5 @@
+[docker-language-server]
+source = "github"
+github = "docker/docker-language-server"
+prefix = "v"
+use_latest_release = true
