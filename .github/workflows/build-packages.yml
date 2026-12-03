@@ -125,6 +125,8 @@ jobs:
           - type: local
             pkgbase: docker-language-server
           - type: aur
+            pkgbase: dotnet-core-bin
+          - type: aur
             pkgbase: downgrade
           - type: aur
             pkgbase: dxvk
@@ -234,8 +236,6 @@ jobs:
             devel: true
           - type: aur
             pkgbase: realitlscanner
-          - type: aur
-            pkgbase: roslyn-ls
           - type: aur
             pkgbase: ruffle
           - type: aur
@@ -456,6 +456,10 @@ jobs:
             pkgbase: qcm
             depends:
               - lito
+          - type: aur
+            pkgbase: roslyn-ls
+            depends:
+              - dotnet-core-bin
           - type: aur
             pkgbase: spotube
             depends:
