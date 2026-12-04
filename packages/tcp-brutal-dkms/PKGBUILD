@@ -1,18 +1,12 @@
 pkgname=(tcp-brutal-dkms tcp-brutal-tools)
-pkgver=2.0.1
+pkgver=2.0.2
 pkgrel=1
 pkgdesc="Hysteria's congestion control algorithm ported to TCP."
 arch=(x86_64)
 url=https://github.com/HyNetworks/tcp-brutal
 license=(GPL-3.0-only)
 source=("tcp-brutal-$pkgver.tar.gz::https://github.com/HyNetworks/tcp-brutal/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('55889848e85463a4547c2691e6cf7bd1b140305b808aa4004b8c2a19d1f44efd')
-
-prepare() {
-    cd "tcp-brutal-$pkgver"
-    # https://github.com/HyNetworks/tcp-brutal/issues/38#issuecomment-7124566746
-    sed -i 's/unsigned int/(unsigned int|u32)/' Makefile
-}
+sha256sums=('f9742160f60904de5a984a0246f729f160ba1da8a1bc528bdf2ff1d41f34d639')
 
 build() {
     cd "tcp-brutal-$pkgver"
