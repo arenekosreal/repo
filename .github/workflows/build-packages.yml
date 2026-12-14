@@ -95,7 +95,7 @@ jobs:
           - type: aur
             pkgbase: ayugram-desktop
             clean-runner: true
-            set-swap: 64G
+            set-swap: 96G
           - type: aur
             pkgbase: basedpyright
           - type: aur
@@ -183,7 +183,7 @@ jobs:
           - type: aur
             pkgbase: nagram-desktop
             clean-runner: true
-            set-swap: 64G
+            set-swap: 96G
           - type: aur
             pkgbase: needrestart
           - type: local
