@@ -420,6 +420,8 @@ jobs:
 
           swapon --show
 
+          free -h
+
       - name: Build package
         if: steps.cache.outputs.cache-hit != 'true'
         env: *env
