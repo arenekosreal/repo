@@ -119,8 +119,6 @@ jobs:
           - type: aur
             pkgbase: cloudflarespeedtest
           - type: aur
-            pkgbase: csharp-ls
-          - type: aur
             pkgbase: dendrite
           - type: local
             pkgbase: docker-language-server
@@ -450,6 +448,10 @@ jobs:
       matrix:
         runs-on: ${{ fromJSON(needs.prepare.outputs.runs-on) }}
         package:
+          - type: aur
+            pkgbase: csharp-ls
+            depends:
+              - dotnet-core-bin
           - type: aur
             pkgbase: patool
             depends:
