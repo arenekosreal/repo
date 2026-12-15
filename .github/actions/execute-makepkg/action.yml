@@ -74,7 +74,7 @@ runs:
     - name: Run makepkg
       shell: bash
       run: |
-        env | sudo docker run --workdir /startdir --rm \
+        env | sudo docker run --workdir /startdir --rm --oom-score-adj -500 \
           --env INPUT_PRESERVE_ENV='${{ inputs.preserve-env }}' \
           --env INPUT_STDOUT='/output/stdout/makepkg' \
           --env INPUT_REPO_NAME='${{ inputs.repo-name }}' \
