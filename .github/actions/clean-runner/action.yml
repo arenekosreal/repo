@@ -8,9 +8,7 @@ runs:
       with:
         docker-images: false # Clean them later as action images are here, too.
         preinstalled-runtimes: true
-    - name: Clean docker images
+    - name: Clean docker storage
       shell: bash
-      run: |
-        # makepkg image is labelled as com.github.actions.required=true, it is required by actions.
-        sudo docker image prune --force --filter=label!=com.github.actions.required=true
-        sudo docker builder prune --force --filter=label!=com.github.actions.required=true
+      # makepkg image is labelled as com.github.actions.required=true, it is required by actions.
+      run: sudo docker system prune --volumes --force --filter=label!=com.github.actions.required=true
