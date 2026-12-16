@@ -329,7 +329,7 @@ jobs:
         id: srcinfo
         env: &env
           PACKAGER: ${{ vars.PACKAGER }}
-          MAKEPKG_THRIVE_SYSTEM_GODOT: 'true'
+          #MAKEPKG_THRIVE_SYSTEM_GODOT: 'true'
         uses: ./.github/actions/execute-makepkg
         with:
           where: packages/${{ matrix.package.pkgbase }}
