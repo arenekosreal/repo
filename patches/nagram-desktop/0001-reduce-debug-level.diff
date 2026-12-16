@@ -1,0 +1,18 @@
+diff --git a/PKGBUILD b/PKGBUILD
+index 3689548..474cbcd 100644
+--- a/PKGBUILD
++++ b/PKGBUILD
+@@ -293,6 +293,13 @@ build() {
+   	_api_defines=(-DTDESKTOP_API_TEST=ON)
+   fi
+ 
++  if check_option "debug" "y"
++  then
++    # -g defaults to -g2, eats too much memroy.
++    CFLAGS+=" -g1"
++    CXXFLAGS+=" -g1"
++  fi
++
+   cmake -B build -S Nagram-Qt -G Ninja \
+     -DCMAKE_INSTALL_PREFIX="/usr" \
+     -DCMAKE_INSTALL_LIBEXECDIR=lib \
