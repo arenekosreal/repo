@@ -237,6 +237,8 @@ jobs:
           - type: aur
             pkgbase: ruffle
           - type: aur
+            pkgbase: sharpdbg
+          - type: aur
             pkgbase: spicetify-cli
           - type: aur
             pkgbase: spicetify-extensions-rxri-git
