@@ -1,0 +1,19 @@
+diff --git a/PKGBUILD b/PKGBUILD
+index 59857a9..05865c4 100644
+--- a/PKGBUILD
++++ b/PKGBUILD
+@@ -6,12 +6,12 @@
+ pkgname=netcoredbg
+ _pkgver=3.2.0-1092
+ pkgver="${_pkgver//-/_}"
+-pkgrel=1
++pkgrel=2
+ pkgdesc='Debugger for .NET Core runtime'
+ url='https://github.com/Samsung/netcoredbg'
+ license=('MIT')
+ arch=('x86_64')
+-depends=('dotnet-runtime-10.0' 'glibc' 'gcc-libs')
++depends=('dotnet-runtime-10.0' 'glibc' 'libgcc' 'libstdc++')
+ makedepends=('cmake' 'clang' 'dotnet-sdk-10.0')
+ # keep synced with extra/dotnet-core
+ # see src/source-manifest.json of dotnet/dotnet
