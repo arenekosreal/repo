@@ -1,0 +1,18 @@
+diff --git a/PKGBUILD b/PKGBUILD
+index 80416df..3e484c9 100644
+--- a/PKGBUILD
++++ b/PKGBUILD
+@@ -197,6 +197,13 @@ _build_tg_owt() {
+ }
+ 
+ build() {
++    if check_option "debug" "y"
++    then
++        # -g defaults to -g2, eats too much memroy.
++        CFLAGS+=" -g1"
++        CXXFLAGS+=" -g1"
++    fi
++
+     # Final-link debug info overflows R_X86_64_32; use 64-bit DWARF while retaining LTO.
+     CFLAGS+=' -gdwarf64'
+     CXXFLAGS+=' -gdwarf64'
