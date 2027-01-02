@@ -1,0 +1,13 @@
+diff --git a/PKGBUILD b/PKGBUILD
+index 5497e82..94df054 100644
+--- a/PKGBUILD
++++ b/PKGBUILD
+@@ -6,7 +6,7 @@ pkgdesc='Command-line tool to customize Spotify client'
+ arch=('x86_64' 'i686')
+ url='https://github.com/spicetify/cli'
+ license=('LGPL-2.1-only')
+-makedepends=('go' 'pnpm' 'nodejs')
++makedepends=('go' 'pnpm' 'nodejs' 'libatomic')
+ depends=('glibc' 'bash')
+ optdepends=('xdg-utils: Allows for opening directories in default file manager')
+ source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/v${pkgver}.tar.gz")
